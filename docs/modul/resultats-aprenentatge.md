@@ -6,7 +6,7 @@ Curs 2026-2027
 
 > Caracteritza i selecciona els models d'intel·ligència artificial adequats per a la seva integració en entorns i desenvolupaments software, relacionant-los amb la millora de l'eficiència operativa de les organitzacions i les empreses.
 
-**Hores:** 12 h · **Bloc:** [BA1](../ba1/index.md)
+**Hores:** 18 h · **Bloc:** [BA1](../ba1/index.md)
 
 | CA | Descripció |
 |----|------------|
@@ -19,7 +19,7 @@ Curs 2026-2027
 
 > Aplica tècniques de *prompt engineering* per a la generació, depuració, optimització i documentació de components web en entorns client i servidor, verificant la integritat del codi i complint estàndards de ciberseguretat i bones pràctiques.
 
-**Hores:** 15 h · **Bloc:** [BA1](../ba1/index.md)
+**Hores:** 24 h · **Bloc:** [BA1](../ba1/index.md)
 
 | CA | Descripció |
 |----|------------|
@@ -32,7 +32,7 @@ Curs 2026-2027
 
 > Integra serveis i eines d'IA en aplicacions web mitjançant el consum d'APIs i SDKs de proveïdors d'IA.
 
-**Hores:** 18 h · **Bloc:** [BA2](../ba2/index.md)
+**Hores:** 16 h · **Bloc:** [BA2](../ba2/index.md)
 
 | CA | Descripció |
 |----|------------|
@@ -46,7 +46,7 @@ Curs 2026-2027
 
 > Dissenya i implementa solucions basades en la generació augmentada per recuperació (*Retrieval-Augmented Generation*, RAG) i bases de dades vectorials.
 
-**Hores:** 15 h · **Bloc:** [BA2](../ba2/index.md)
+**Hores:** 8 h · **Bloc:** [BA2](../ba2/index.md)
 
 | CA | Descripció |
 |----|------------|
