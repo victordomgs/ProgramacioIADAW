@@ -4,7 +4,7 @@
 
 !!! info "Dades del mòdul"
     - **Cicle:** CFGS Desenvolupament d'Aplicacions Web · 2n curs
-    - **Durada:** 66 hores · 3 hores setmanals
+    - **Durada:** 72 hores · 3 hores setmanals
     - **Curs:** 2026-2027
 
 ## Què aprendrem?
@@ -16,12 +16,12 @@ Al llarg del mòdul treballarem com integrar la intel·ligència artificial en e
 -   :material-robot-outline: **[BA1 · Models d'IA i prompt engineering](ba1/index.md)**
 
     ---
-    RA1 + RA2 · 27 h. Sistemes d'IA, *prompt engineering* aplicat a components web, programació assistida amb agents.
+    RA1 + RA2 · 42 h. Sistemes d'IA, *prompt engineering* aplicat a components web, programació assistida amb agents.
 
 -   :material-api: **[BA2 · Serveis d'IA i RAG](ba2/index.md)**
 
     ---
-    RA3 + RA4 · 33 h. Consum d'APIs i SDKs, *streaming*, *embeddings*, bases de dades vectorials i RAG.
+    RA3 + RA4 · 24 h. Consum d'APIs i SDKs, *streaming*, *embeddings*, bases de dades vectorials i RAG.
 
 -   :material-scale-balance: **[BA3 · Ètica i dades](ba3/index.md)**
 
