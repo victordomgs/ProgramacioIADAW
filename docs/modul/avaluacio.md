@@ -9,28 +9,28 @@ Si l'alumne/a perd el dret a l'avaluació contínua del mòdul, la qualificació
 ### Qualificació per blocs d'avaluació
 
 $$
-Q_{MP} = \frac{27}{66}\,Q_{BA1} + \frac{33}{66}\,Q_{BA2} + \frac{6}{66}\,Q_{BA3}
+Q_{MP} = \frac{42}{72}\,Q_{BA1} + \frac{24}{72}\,Q_{BA2} + \frac{6}{72}\,Q_{BA3}
 $$
 
 | Bloc | RA | Hores | Pes |
 |------|----|------:|----:|
-| BA1 | RA1 + RA2 | 27 h | 40,9 % |
-| BA2 | RA3 + RA4 | 33 h | 50,0 % |
-| BA3 | RA5 | 6 h | 9,1 % |
+| BA1 | RA1 + RA2 | 42 h | 58,3 % |
+| BA2 | RA3 + RA4 | 24 h | 33,3 % |
+| BA3 | RA5 | 6 h | 8,3 % |
 
 ### Qualificació per resultats d'aprenentatge
 
 $$
-Q_{MP} = \frac{12}{66}\,Q_{RA1} + \frac{15}{66}\,Q_{RA2} + \frac{18}{66}\,Q_{RA3} + \frac{15}{66}\,Q_{RA4} + \frac{6}{66}\,Q_{RA5}
+Q_{MP} = \frac{18}{72}\,Q_{RA1} + \frac{24}{72}\,Q_{RA2} + \frac{16}{72}\,Q_{RA3} + \frac{8}{72}\,Q_{RA4} + \frac{6}{72}\,Q_{RA5}
 $$
 
 | RA | Hores | Pes |
 |----|------:|----:|
-| RA1 | 12 h | 18,2 % |
-| RA2 | 15 h | 22,7 % |
-| RA3 | 18 h | 27,3 % |
-| RA4 | 15 h | 22,7 % |
-| RA5 | 6 h | 9,1 % |
+| RA1 | 18 h | 25 % |
+| RA2 | 24 h | 33,3 % |
+| RA3 | 16 h | 22,2 % |
+| RA4 | 8 h | 11,1 % |
+| RA5 | 6 h | 8,3 % |
 
 ### Recuperació
 
