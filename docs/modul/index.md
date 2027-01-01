@@ -2,7 +2,7 @@
 
 ## Temporització i organització
 
-El mòdul **M0617 - Programació Assistida per IA** està ubicat al segon curs del cicle formatiu de Desenvolupament d'Aplicacions Web. Té **66 hores** de docència a classe, distribuïdes en **3 hores setmanals**.
+El mòdul **M0617 - Programació Assistida per IA** està ubicat al segon curs del cicle formatiu de Desenvolupament d'Aplicacions Web. Té **72 hores** de docència a classe, distribuïdes en **3 hores setmanals**.
 
 ## Blocs d'avaluació
 
@@ -10,10 +10,10 @@ Per facilitar l'avaluació, el mòdul es divideix en tres blocs d'avaluació (BA
 
 | Bloc | Resultats d'aprenentatge | Hores | Pes |
 |------|--------------------------|------:|----:|
-| [BA1 · Models d'IA i prompt engineering](../ba1/index.md) | RA1 + RA2 | 27 h | 40,9 % |
-| [BA2 · Serveis d'IA i RAG](../ba2/index.md) | RA3 + RA4 | 33 h | 50,0 % |
-| [BA3 · Ètica i dades](../ba3/index.md) | RA5 | 6 h | 9,1 % |
-| **Total** | | **66 h** | **100 %** |
+| [BA1 · Models d'IA i prompt engineering](../ba1/index.md) | RA1 + RA2 | 42 h | 58,3 % |
+| [BA2 · Serveis d'IA i RAG](../ba2/index.md) | RA3 + RA4 | 24 h | 33,3 % |
+| [BA3 · Ètica i dades](../ba3/index.md) | RA5 | 6 h | 8,3 % |
+| **Total** | | **72 h** | **100 %** |
 
 ## Estratègies metodològiques
 
